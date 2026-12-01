@@ -4,10 +4,20 @@
 
 **Faixa de preço:** R$ 9,90 a R$ 97 · **Fonte:** Biblioteca de Anúncios da Meta · **Idioma:** português
 
+
+> ### 🔔 O pedágio é um só
+>
+> Este material é **100% gratuito**, e eu não cobro nada por ele. Em troca, peço só uma coisa:
+>
+> **👉 Siga [@lumina_company](https://www.instagram.com/lumina_company/) no Instagram.**
+>
+> Lá eu compartilho mais skills, agentes e estratégias de venda online.
+
 ---
 
 ## Sumário
 
+- [Recomendo usar com o OpenBot](#recomendo-usar-com-o-openbot)
 - [O que é](#o-que-é)
 - [Para quem é](#para-quem-é)
 - [Como funciona](#como-funciona)
@@ -23,6 +33,21 @@
 - [Problemas comuns](#problemas-comuns)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Aviso](#aviso)
+
+---
+
+## Recomendo usar com o OpenBot
+
+Esta skill foi feita para agentes do **[OpenBot](https://openbot.run)** e é nele que eu uso. Ele é um aplicativo gratuito para computador que roda agentes de IA como uma equipe, usando o plano do ChatGPT, Claude, Gemini ou Grok que você já paga, ou um modelo próprio.
+
+Por que combina com o minerador:
+
+- cada agente tem acesso a navegador, que é o requisito da skill;
+- dá para agendar a rotina diária "Trazer as 10 melhores ofertas do dia";
+- cada agente guarda o seu histórico de trabalho, o que ajuda a não repetir ofertas;
+- código e site: [github.com/nightly-labs/openbot](https://github.com/nightly-labs/openbot).
+
+A skill também funciona em outros agentes. O passo a passo está em [Instalação](#instalação).
 
 ---
 
@@ -261,4 +286,4 @@ O texto da skill não pede senha, token nem dados seus. O que o agente consegue 
 
 ---
 
-**Lumina Miner** · Gostou? Deixe uma ⭐ no repositório e compartilhe com quem está começando.
+**Lumina Miner** · Gostou? Deixe uma ⭐ no repositório, compartilhe com quem está começando e **siga [@lumina_company](https://www.instagram.com/lumina_company/)**.
