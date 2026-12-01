@@ -1,4 +1,4 @@
-# Minerador de Ofertas
+# Lumina Miner
 
 Skill para agentes de IA que minera infoprodutos **low ticket no Brasil** (R$ 9,90 a R$ 97) com sinais de escala na Biblioteca de Anúncios da Meta, confere página e checkout e entrega uma ficha de cada oferta para você modelar a sua versão.
 
@@ -15,12 +15,12 @@ O agente precisa ter acesso a um navegador.
 
 ## Instalação
 
-**OpenBot:** crie um agente e cole o conteúdo de [`SKILL.md`](SKILL.md) (abaixo do cabeçalho) nas instruções dele, ou peça a um agente para salvar o arquivo como skill.
+**OpenBot:** crie um agente chamado Lumina Miner e cole o conteúdo de [`SKILL.md`](SKILL.md) (abaixo do cabeçalho) nas instruções dele, ou peça a um agente para salvar o arquivo como skill.
 
 **Claude Code:**
 
 ```bash
-git clone https://github.com/HROSHEY/minerador-de-ofertas.git ~/.claude/skills/minerador-de-ofertas
+git clone https://github.com/HROSHEY/minerador-de-ofertas.git ~/.claude/skills/lumina-miner
 ```
 
 ## Como usar
