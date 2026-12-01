@@ -97,13 +97,13 @@ A [Biblioteca de Anúncios da Meta](https://www.facebook.com/ads/library/) é p�
 **macOS e Linux**
 
 ```bash
-git clone https://github.com/HROSHEY/minerador-de-ofertas.git ~/.claude/skills/lumina-miner
+git clone https://github.com/HROSHEY/Lumina-Miner.git ~/.claude/skills/lumina-miner
 ```
 
 **Windows (PowerShell)**
 
 ```powershell
-git clone https://github.com/HROSHEY/minerador-de-ofertas.git "$HOME\.claude\skills\lumina-miner"
+git clone https://github.com/HROSHEY/Lumina-Miner.git "$HOME\.claude\skills\lumina-miner"
 ```
 
 Abra uma sessão nova do Claude Code e peça: `Use a skill lumina-miner e traga as 10 melhores ofertas do dia`.
